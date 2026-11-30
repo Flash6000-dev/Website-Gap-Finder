@@ -1,0 +1,9 @@
+.env
+leads.csv
+leads.xlsx
+*.xlsx
+*.csv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
