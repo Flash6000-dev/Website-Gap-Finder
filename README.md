@@ -1,6 +1,6 @@
 # Website-Gap-Finder
 
-[![tests](../../actions/workflows/tests.yml/badge.svg)](../../actions/workflows/tests.yml)
+[![tests](https://github.com/Flash6000-dev/Website-Gap-Finder/actions/workflows/tests.yml/badge.svg)](https://github.com/Flash6000-dev/Website-Gap-Finder/actions/workflows/tests.yml)
 
 A small Python command-line tool that finds **businesses with no website listed on Google**, and optionally those that look like
 they have several branches under the same brand. It uses Google's official **Places API (New)** with your own API key. It doesn't
